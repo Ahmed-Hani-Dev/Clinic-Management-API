@@ -1,0 +1,861 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Projects_ITI\\FinalProjectAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|d:\\projects_iti\\finalprojectapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|d:\\projects_iti\\finalprojectapi\\controllers\\patientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|solutionrelative:controllers\\patientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|d:\\projects_iti\\finalprojectapi\\controllers\\medicalrecordscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|solutionrelative:controllers\\medicalrecordscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|d:\\projects_iti\\finalprojectapi\\controllers\\doctorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|solutionrelative:controllers\\doctorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|d:\\projects_iti\\finalprojectapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|d:\\projects_iti\\finalprojectapi\\controllers\\appointmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|solutionrelative:controllers\\appointmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|d:\\projects_iti\\finalprojectapi\\dtos\\authdtos\\changepassworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|solutionrelative:dtos\\authdtos\\changepassworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|d:\\projects_iti\\finalprojectapi\\dtos\\authdtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|solutionrelative:dtos\\authdtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|d:\\projects_iti\\finalprojectapi\\dtos\\authdtos\\userprofiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|solutionrelative:dtos\\authdtos\\userprofiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|d:\\projects_iti\\finalprojectapi\\models\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|solutionrelative:models\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|d:\\projects_iti\\finalprojectapi\\repositorypro\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|solutionrelative:repositorypro\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|d:\\projects_iti\\finalprojectapi\\repositorypro\\irepositorypro\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|solutionrelative:repositorypro\\irepositorypro\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|d:\\projects_iti\\finalprojectapi\\models\\clinicdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|solutionrelative:models\\clinicdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|d:\\projects_iti\\finalprojectapi\\migrations\\20251102170035_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|solutionrelative:migrations\\20251102170035_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|d:\\projects_iti\\finalprojectapi\\models\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|solutionrelative:models\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|d:\\projects_iti\\finalprojectapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|d:\\projects_iti\\finalprojectapi\\unitofworkpro\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|solutionrelative:unitofworkpro\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|d:\\projects_iti\\finalprojectapi\\dtos\\authdtos\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|solutionrelative:dtos\\authdtos\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|d:\\projects_iti\\finalprojectapi\\dtos\\authdtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|solutionrelative:dtos\\authdtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|d:\\projects_iti\\finalprojectapi\\models\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|solutionrelative:models\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|d:\\projects_iti\\finalprojectapi\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|solutionrelative:models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|d:\\projects_iti\\finalprojectapi\\repositorypro\\appointmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|solutionrelative:repositorypro\\appointmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|d:\\projects_iti\\finalprojectapi\\unitofworkpro\\iunitofworkpro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|solutionrelative:unitofworkpro\\iunitofworkpro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|d:\\projects_iti\\finalprojectapi\\repositorypro\\irepositorypro\\iappointmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|solutionrelative:repositorypro\\irepositorypro\\iappointmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|d:\\projects_iti\\finalprojectapi\\repositorypro\\irepositorypro\\imedicalrecordrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|solutionrelative:repositorypro\\irepositorypro\\imedicalrecordrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|d:\\projects_iti\\finalprojectapi\\repositorypro\\medicalrecordrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|solutionrelative:repositorypro\\medicalrecordrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|d:\\projects_iti\\finalprojectapi\\finalprojectapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|solutionrelative:finalprojectapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|d:\\projects_iti\\finalprojectapi\\repositorypro\\patientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|solutionrelative:repositorypro\\patientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|d:\\projects_iti\\finalprojectapi\\repositorypro\\irepositorypro\\ipatientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|solutionrelative:repositorypro\\irepositorypro\\ipatientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|d:\\projects_iti\\finalprojectapi\\repositorypro\\doctorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|solutionrelative:repositorypro\\doctorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|d:\\projects_iti\\finalprojectapi\\repositorypro\\irepositorypro\\idoctorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|solutionrelative:repositorypro\\irepositorypro\\idoctorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|d:\\projects_iti\\finalprojectapi\\repositorypro\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|solutionrelative:repositorypro\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|d:\\projects_iti\\finalprojectapi\\repositorypro\\irepositorypro\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|solutionrelative:repositorypro\\irepositorypro\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|d:\\projects_iti\\finalprojectapi\\dtos\\medicalrecorddtos\\updatemedicalrecorddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|solutionrelative:dtos\\medicalrecorddtos\\updatemedicalrecorddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|d:\\projects_iti\\finalprojectapi\\dtos\\medicalrecorddtos\\createmedicalrecorddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|solutionrelative:dtos\\medicalrecorddtos\\createmedicalrecorddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|d:\\projects_iti\\finalprojectapi\\dtos\\medicalrecorddtos\\medicalrecorddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|solutionrelative:dtos\\medicalrecorddtos\\medicalrecorddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|d:\\projects_iti\\finalprojectapi\\dtos\\appointmentdtos\\updateappointmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|solutionrelative:dtos\\appointmentdtos\\updateappointmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|d:\\projects_iti\\finalprojectapi\\dtos\\appointmentdtos\\createappointmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|solutionrelative:dtos\\appointmentdtos\\createappointmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|d:\\projects_iti\\finalprojectapi\\dtos\\appointmentdtos\\appointmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|solutionrelative:dtos\\appointmentdtos\\appointmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|d:\\projects_iti\\finalprojectapi\\dtos\\patientdtos\\updatepatientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|solutionrelative:dtos\\patientdtos\\updatepatientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|d:\\projects_iti\\finalprojectapi\\dtos\\patientdtos\\createpatientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|solutionrelative:dtos\\patientdtos\\createpatientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|d:\\projects_iti\\finalprojectapi\\dtos\\patientdtos\\patientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|solutionrelative:dtos\\patientdtos\\patientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|d:\\projects_iti\\finalprojectapi\\dtos\\doctordtos\\createdoctordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|solutionrelative:dtos\\doctordtos\\createdoctordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|d:\\projects_iti\\finalprojectapi\\dtos\\doctordtos\\doctordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|solutionrelative:dtos\\doctordtos\\doctordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|d:\\projects_iti\\finalprojectapi\\dtos\\doctordtos\\updatedoctordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|solutionrelative:dtos\\doctordtos\\updatedoctordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|d:\\projects_iti\\finalprojectapi\\models\\medicalrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|solutionrelative:models\\medicalrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|d:\\projects_iti\\finalprojectapi\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256C1FCD-B9E4-4C83-9220-D02D3098DA08}|FinalProjectAPI.csproj|solutionrelative:models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 14,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppointmentsController.cs",
+              "DocumentMoniker": "D:\\Projects_ITI\\FinalProjectAPI\\Controllers\\AppointmentsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AppointmentsController.cs",
+              "ToolTip": "D:\\Projects_ITI\\FinalProjectAPI\\Controllers\\AppointmentsController.cs",
+              "RelativeToolTip": "Controllers\\AppointmentsController.cs",
+              "ViewState": "AgIAADgBAAAAAAAAAAAwwE0BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T15:29:46.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserProfileDTO.cs",
+              "DocumentMoniker": "D:\\Projects_ITI\\FinalProjectAPI\\DTOs\\AuthDTOs\\UserProfileDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\AuthDTOs\\UserProfileDTO.cs",
+              "ToolTip": "D:\\Projects_ITI\\FinalProjectAPI\\DTOs\\AuthDTOs\\UserProfileDTO.cs",
+              "RelativeToolTip": "DTOs\\AuthDTOs\\UserProfileDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T16:08:43.73Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RegisterDTO.cs",
+              "DocumentMoniker": "D:\\Projects_ITI\\FinalProjectAPI\\DTOs\\AuthDTOs\\RegisterDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\AuthDTOs\\RegisterDTO.cs",
+              "ToolTip": "D:\\Projects_ITI\\FinalProjectAPI\\DTOs\\AuthDTOs\\RegisterDTO.cs",
+              "RelativeToolTip": "DTOs\\AuthDTOs\\RegisterDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T16:08:41.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ChangePasswordDTO.cs",
+              "DocumentMoniker": "D:\\Projects_ITI\\FinalProjectAPI\\DTOs\\AuthDTOs\\ChangePasswordDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\AuthDTOs\\ChangePasswordDTO.cs",
+              "ToolTip": "D:\\Projects_ITI\\FinalProjectAPI\\DTOs\\AuthDTOs\\ChangePasswordDTO.cs",
+              "RelativeToolTip": "DTOs\\AuthDTOs\\ChangePasswordDTO.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAkwBMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T16:08:43.376Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\Projects_ITI\\FinalProjectAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "D:\\Projects_ITI\\FinalProjectAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAwwF0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T21:19:47.85Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MedicalRecordsController.cs",
+              "DocumentMoniker": "D:\\Projects_ITI\\FinalProjectAPI\\Controllers\\MedicalRecordsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MedicalRecordsController.cs",
+              "ToolTip": "D:\\Projects_ITI\\FinalProjectAPI\\Controllers\\MedicalRecordsController.cs",
+              "RelativeToolTip": "Controllers\\MedicalRecordsController.cs",
+              "ViewState": "AgIAAMYAAAAAAAAAAAAwwNsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T15:31:03.43Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DoctorsController.cs",
+              "DocumentMoniker": "D:\\Projects_ITI\\FinalProjectAPI\\Controllers\\DoctorsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DoctorsController.cs",
+              "ToolTip": "D:\\Projects_ITI\\FinalProjectAPI\\Controllers\\DoctorsController.cs",
+              "RelativeToolTip": "Controllers\\DoctorsController.cs",
+              "ViewState": "AgIAALQAAAAAAAAAAAAwwMkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T15:20:47.25Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PatientsController.cs",
+              "DocumentMoniker": "D:\\Projects_ITI\\FinalProjectAPI\\Controllers\\PatientsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PatientsController.cs",
+              "ToolTip": "D:\\Projects_ITI\\FinalProjectAPI\\Controllers\\PatientsController.cs",
+              "RelativeToolTip": "Controllers\\PatientsController.cs",
+              "ViewState": "AgIAAAwBAAAAAAAAAAAwwCEBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T15:27:30.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Projects_ITI\\FinalProjectAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Projects_ITI\\FinalProjectAPI\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T18:47:48.522Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Appointment.cs",
+              "DocumentMoniker": "D:\\Projects_ITI\\FinalProjectAPI\\Models\\Appointment.cs",
+              "RelativeDocumentMoniker": "Models\\Appointment.cs",
+              "ToolTip": "D:\\Projects_ITI\\FinalProjectAPI\\Models\\Appointment.cs",
+              "RelativeToolTip": "Models\\Appointment.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAQwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T18:01:59.148Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\Projects_ITI\\FinalProjectAPI\\RepositoryPro\\AuthService.cs",
+              "RelativeDocumentMoniker": "RepositoryPro\\AuthService.cs",
+              "ToolTip": "D:\\Projects_ITI\\FinalProjectAPI\\RepositoryPro\\AuthService.cs",
+              "RelativeToolTip": "RepositoryPro\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAL8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T16:11:49.555Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "D:\\Projects_ITI\\FinalProjectAPI\\RepositoryPro\\IRepositoryPro\\IAuthService.cs",
+              "RelativeDocumentMoniker": "RepositoryPro\\IRepositoryPro\\IAuthService.cs",
+              "ToolTip": "D:\\Projects_ITI\\FinalProjectAPI\\RepositoryPro\\IRepositoryPro\\IAuthService.cs",
+              "RelativeToolTip": "RepositoryPro\\IRepositoryPro\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T16:11:02.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ClinicDbContext.cs",
+              "DocumentMoniker": "D:\\Projects_ITI\\FinalProjectAPI\\Models\\ClinicDbContext.cs",
+              "RelativeDocumentMoniker": "Models\\ClinicDbContext.cs",
+              "ToolTip": "D:\\Projects_ITI\\FinalProjectAPI\\Models\\ClinicDbContext.cs",
+              "RelativeToolTip": "Models\\ClinicDbContext.cs",
+              "ViewState": "AgIAAPACAAAAAAAAAAAcwAoDAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T18:56:58.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Doctor.cs",
+              "DocumentMoniker": "D:\\Projects_ITI\\FinalProjectAPI\\Models\\Doctor.cs",
+              "RelativeDocumentMoniker": "Models\\Doctor.cs",
+              "ToolTip": "D:\\Projects_ITI\\FinalProjectAPI\\Models\\Doctor.cs",
+              "RelativeToolTip": "Models\\Doctor.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAiwDwAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T17:58:44.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "20251102170035_Init.cs",
+              "DocumentMoniker": "D:\\Projects_ITI\\FinalProjectAPI\\Migrations\\20251102170035_Init.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251102170035_Init.cs",
+              "ToolTip": "D:\\Projects_ITI\\FinalProjectAPI\\Migrations\\20251102170035_Init.cs",
+              "RelativeToolTip": "Migrations\\20251102170035_Init.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T17:00:35.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Projects_ITI\\FinalProjectAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\Projects_ITI\\FinalProjectAPI\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-28T19:10:05.829Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "D:\\Projects_ITI\\FinalProjectAPI\\UnitOfWorkPro\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "UnitOfWorkPro\\UnitOfWork.cs",
+              "ToolTip": "D:\\Projects_ITI\\FinalProjectAPI\\UnitOfWorkPro\\UnitOfWork.cs",
+              "RelativeToolTip": "UnitOfWorkPro\\UnitOfWork.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowCMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T12:32:23.85Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AuthResponseDTO.cs",
+              "DocumentMoniker": "D:\\Projects_ITI\\FinalProjectAPI\\DTOs\\AuthDTOs\\AuthResponseDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\AuthDTOs\\AuthResponseDTO.cs",
+              "ToolTip": "D:\\Projects_ITI\\FinalProjectAPI\\DTOs\\AuthDTOs\\AuthResponseDTO.cs",
+              "RelativeToolTip": "DTOs\\AuthDTOs\\AuthResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T16:08:43.053Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "LoginDTO.cs",
+              "DocumentMoniker": "D:\\Projects_ITI\\FinalProjectAPI\\DTOs\\AuthDTOs\\LoginDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\AuthDTOs\\LoginDTO.cs",
+              "ToolTip": "D:\\Projects_ITI\\FinalProjectAPI\\DTOs\\AuthDTOs\\LoginDTO.cs",
+              "RelativeToolTip": "DTOs\\AuthDTOs\\LoginDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T16:08:42.736Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "D:\\Projects_ITI\\FinalProjectAPI\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "Models\\ApplicationUser.cs",
+              "ToolTip": "D:\\Projects_ITI\\FinalProjectAPI\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T21:02:04.467Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Patient.cs",
+              "DocumentMoniker": "D:\\Projects_ITI\\FinalProjectAPI\\Models\\Patient.cs",
+              "RelativeDocumentMoniker": "Models\\Patient.cs",
+              "ToolTip": "D:\\Projects_ITI\\FinalProjectAPI\\Models\\Patient.cs",
+              "RelativeToolTip": "Models\\Patient.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAiwDoAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T18:00:53.257Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AppointmentRepository.cs",
+              "DocumentMoniker": "D:\\Projects_ITI\\FinalProjectAPI\\RepositoryPro\\AppointmentRepository.cs",
+              "RelativeDocumentMoniker": "RepositoryPro\\AppointmentRepository.cs",
+              "ToolTip": "D:\\Projects_ITI\\FinalProjectAPI\\RepositoryPro\\AppointmentRepository.cs",
+              "RelativeToolTip": "RepositoryPro\\AppointmentRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAYAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T12:21:03.058Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IUnitOfWorkPro.cs",
+              "DocumentMoniker": "D:\\Projects_ITI\\FinalProjectAPI\\UnitOfWorkPro\\IUnitOfWorkPro.cs",
+              "RelativeDocumentMoniker": "UnitOfWorkPro\\IUnitOfWorkPro.cs",
+              "ToolTip": "D:\\Projects_ITI\\FinalProjectAPI\\UnitOfWorkPro\\IUnitOfWorkPro.cs",
+              "RelativeToolTip": "UnitOfWorkPro\\IUnitOfWorkPro.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T12:33:21.652Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "MedicalRecordRepository.cs",
+              "DocumentMoniker": "D:\\Projects_ITI\\FinalProjectAPI\\RepositoryPro\\MedicalRecordRepository.cs",
+              "RelativeDocumentMoniker": "RepositoryPro\\MedicalRecordRepository.cs",
+              "ToolTip": "D:\\Projects_ITI\\FinalProjectAPI\\RepositoryPro\\MedicalRecordRepository.cs",
+              "RelativeToolTip": "RepositoryPro\\MedicalRecordRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T12:24:10.587Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "FinalProjectAPI",
+              "DocumentMoniker": "D:\\Projects_ITI\\FinalProjectAPI\\FinalProjectAPI.csproj",
+              "RelativeDocumentMoniker": "FinalProjectAPI.csproj",
+              "ToolTip": "D:\\Projects_ITI\\FinalProjectAPI\\FinalProjectAPI.csproj",
+              "RelativeToolTip": "FinalProjectAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-31T12:30:43.452Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IMedicalRecordRepository.cs",
+              "DocumentMoniker": "D:\\Projects_ITI\\FinalProjectAPI\\RepositoryPro\\IRepositoryPro\\IMedicalRecordRepository.cs",
+              "RelativeDocumentMoniker": "RepositoryPro\\IRepositoryPro\\IMedicalRecordRepository.cs",
+              "ToolTip": "D:\\Projects_ITI\\FinalProjectAPI\\RepositoryPro\\IRepositoryPro\\IMedicalRecordRepository.cs",
+              "RelativeToolTip": "RepositoryPro\\IRepositoryPro\\IMedicalRecordRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T12:23:29.725Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IAppointmentRepository.cs",
+              "DocumentMoniker": "D:\\Projects_ITI\\FinalProjectAPI\\RepositoryPro\\IRepositoryPro\\IAppointmentRepository.cs",
+              "RelativeDocumentMoniker": "RepositoryPro\\IRepositoryPro\\IAppointmentRepository.cs",
+              "ToolTip": "D:\\Projects_ITI\\FinalProjectAPI\\RepositoryPro\\IRepositoryPro\\IAppointmentRepository.cs",
+              "RelativeToolTip": "RepositoryPro\\IRepositoryPro\\IAppointmentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T12:16:15.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "PatientRepository.cs",
+              "DocumentMoniker": "D:\\Projects_ITI\\FinalProjectAPI\\RepositoryPro\\PatientRepository.cs",
+              "RelativeDocumentMoniker": "RepositoryPro\\PatientRepository.cs",
+              "ToolTip": "D:\\Projects_ITI\\FinalProjectAPI\\RepositoryPro\\PatientRepository.cs",
+              "RelativeToolTip": "RepositoryPro\\PatientRepository.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAmwCIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T12:15:16.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IPatientRepository.cs",
+              "DocumentMoniker": "D:\\Projects_ITI\\FinalProjectAPI\\RepositoryPro\\IRepositoryPro\\IPatientRepository.cs",
+              "RelativeDocumentMoniker": "RepositoryPro\\IRepositoryPro\\IPatientRepository.cs",
+              "ToolTip": "D:\\Projects_ITI\\FinalProjectAPI\\RepositoryPro\\IRepositoryPro\\IPatientRepository.cs",
+              "RelativeToolTip": "RepositoryPro\\IRepositoryPro\\IPatientRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T12:12:35.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "DoctorRepository.cs",
+              "DocumentMoniker": "D:\\Projects_ITI\\FinalProjectAPI\\RepositoryPro\\DoctorRepository.cs",
+              "RelativeDocumentMoniker": "RepositoryPro\\DoctorRepository.cs",
+              "ToolTip": "D:\\Projects_ITI\\FinalProjectAPI\\RepositoryPro\\DoctorRepository.cs",
+              "RelativeToolTip": "RepositoryPro\\DoctorRepository.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAA7wCkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T12:06:12.274Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IDoctorRepository.cs",
+              "DocumentMoniker": "D:\\Projects_ITI\\FinalProjectAPI\\RepositoryPro\\IRepositoryPro\\IDoctorRepository.cs",
+              "RelativeDocumentMoniker": "RepositoryPro\\IRepositoryPro\\IDoctorRepository.cs",
+              "ToolTip": "D:\\Projects_ITI\\FinalProjectAPI\\RepositoryPro\\IRepositoryPro\\IDoctorRepository.cs",
+              "RelativeToolTip": "RepositoryPro\\IRepositoryPro\\IDoctorRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T12:05:28.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "D:\\Projects_ITI\\FinalProjectAPI\\RepositoryPro\\Repository.cs",
+              "RelativeDocumentMoniker": "RepositoryPro\\Repository.cs",
+              "ToolTip": "D:\\Projects_ITI\\FinalProjectAPI\\RepositoryPro\\Repository.cs",
+              "RelativeToolTip": "RepositoryPro\\Repository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T16:45:50.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "D:\\Projects_ITI\\FinalProjectAPI\\RepositoryPro\\IRepositoryPro\\IRepository.cs",
+              "RelativeDocumentMoniker": "RepositoryPro\\IRepositoryPro\\IRepository.cs",
+              "ToolTip": "D:\\Projects_ITI\\FinalProjectAPI\\RepositoryPro\\IRepositoryPro\\IRepository.cs",
+              "RelativeToolTip": "RepositoryPro\\IRepositoryPro\\IRepository.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAkwBMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T16:45:10.761Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "UpdatePatientDTO.cs",
+              "DocumentMoniker": "D:\\Projects_ITI\\FinalProjectAPI\\DTOs\\PatientDTOs\\UpdatePatientDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\PatientDTOs\\UpdatePatientDTO.cs",
+              "ToolTip": "D:\\Projects_ITI\\FinalProjectAPI\\DTOs\\PatientDTOs\\UpdatePatientDTO.cs",
+              "RelativeToolTip": "DTOs\\PatientDTOs\\UpdatePatientDTO.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAgwBkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T16:35:23.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "AppointmentDTO.cs",
+              "DocumentMoniker": "D:\\Projects_ITI\\FinalProjectAPI\\DTOs\\AppointmentDTOs\\AppointmentDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\AppointmentDTOs\\AppointmentDTO.cs",
+              "ToolTip": "D:\\Projects_ITI\\FinalProjectAPI\\DTOs\\AppointmentDTOs\\AppointmentDTO.cs",
+              "RelativeToolTip": "DTOs\\AppointmentDTOs\\AppointmentDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T16:36:37.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "CreateAppointmentDTO.cs",
+              "DocumentMoniker": "D:\\Projects_ITI\\FinalProjectAPI\\DTOs\\AppointmentDTOs\\CreateAppointmentDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\AppointmentDTOs\\CreateAppointmentDTO.cs",
+              "ToolTip": "D:\\Projects_ITI\\FinalProjectAPI\\DTOs\\AppointmentDTOs\\CreateAppointmentDTO.cs",
+              "RelativeToolTip": "DTOs\\AppointmentDTOs\\CreateAppointmentDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T16:36:38.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "UpdateAppointmentDTO.cs",
+              "DocumentMoniker": "D:\\Projects_ITI\\FinalProjectAPI\\DTOs\\AppointmentDTOs\\UpdateAppointmentDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\AppointmentDTOs\\UpdateAppointmentDTO.cs",
+              "ToolTip": "D:\\Projects_ITI\\FinalProjectAPI\\DTOs\\AppointmentDTOs\\UpdateAppointmentDTO.cs",
+              "RelativeToolTip": "DTOs\\AppointmentDTOs\\UpdateAppointmentDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T16:36:38.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "MedicalRecordDTO.cs",
+              "DocumentMoniker": "D:\\Projects_ITI\\FinalProjectAPI\\DTOs\\MedicalRecordDTOs\\MedicalRecordDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\MedicalRecordDTOs\\MedicalRecordDTO.cs",
+              "ToolTip": "D:\\Projects_ITI\\FinalProjectAPI\\DTOs\\MedicalRecordDTOs\\MedicalRecordDTO.cs",
+              "RelativeToolTip": "DTOs\\MedicalRecordDTOs\\MedicalRecordDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T16:38:28.586Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "CreateMedicalRecordDTO.cs",
+              "DocumentMoniker": "D:\\Projects_ITI\\FinalProjectAPI\\DTOs\\MedicalRecordDTOs\\CreateMedicalRecordDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\MedicalRecordDTOs\\CreateMedicalRecordDTO.cs",
+              "ToolTip": "D:\\Projects_ITI\\FinalProjectAPI\\DTOs\\MedicalRecordDTOs\\CreateMedicalRecordDTO.cs",
+              "RelativeToolTip": "DTOs\\MedicalRecordDTOs\\CreateMedicalRecordDTO.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBkAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T16:38:28.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "UpdateMedicalRecordDTO.cs",
+              "DocumentMoniker": "D:\\Projects_ITI\\FinalProjectAPI\\DTOs\\MedicalRecordDTOs\\UpdateMedicalRecordDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\MedicalRecordDTOs\\UpdateMedicalRecordDTO.cs",
+              "ToolTip": "D:\\Projects_ITI\\FinalProjectAPI\\DTOs\\MedicalRecordDTOs\\UpdateMedicalRecordDTO.cs",
+              "RelativeToolTip": "DTOs\\MedicalRecordDTOs\\UpdateMedicalRecordDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T16:38:29.274Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "CreatePatientDTO.cs",
+              "DocumentMoniker": "D:\\Projects_ITI\\FinalProjectAPI\\DTOs\\PatientDTOs\\CreatePatientDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\PatientDTOs\\CreatePatientDTO.cs",
+              "ToolTip": "D:\\Projects_ITI\\FinalProjectAPI\\DTOs\\PatientDTOs\\CreatePatientDTO.cs",
+              "RelativeToolTip": "DTOs\\PatientDTOs\\CreatePatientDTO.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAcwCAAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T16:35:23.197Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "PatientDTO.cs",
+              "DocumentMoniker": "D:\\Projects_ITI\\FinalProjectAPI\\DTOs\\PatientDTOs\\PatientDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\PatientDTOs\\PatientDTO.cs",
+              "ToolTip": "D:\\Projects_ITI\\FinalProjectAPI\\DTOs\\PatientDTOs\\PatientDTO.cs",
+              "RelativeToolTip": "DTOs\\PatientDTOs\\PatientDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T16:35:22.732Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "CreateDoctorDTO.cs",
+              "DocumentMoniker": "D:\\Projects_ITI\\FinalProjectAPI\\DTOs\\DoctorDTOs\\CreateDoctorDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\DoctorDTOs\\CreateDoctorDTO.cs",
+              "ToolTip": "D:\\Projects_ITI\\FinalProjectAPI\\DTOs\\DoctorDTOs\\CreateDoctorDTO.cs",
+              "RelativeToolTip": "DTOs\\DoctorDTOs\\CreateDoctorDTO.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAcwCQAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T16:33:26.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "DoctorDTO.cs",
+              "DocumentMoniker": "D:\\Projects_ITI\\FinalProjectAPI\\DTOs\\DoctorDTOs\\DoctorDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\DoctorDTOs\\DoctorDTO.cs",
+              "ToolTip": "D:\\Projects_ITI\\FinalProjectAPI\\DTOs\\DoctorDTOs\\DoctorDTO.cs",
+              "RelativeToolTip": "DTOs\\DoctorDTOs\\DoctorDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T16:33:26.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "UpdateDoctorDTO.cs",
+              "DocumentMoniker": "D:\\Projects_ITI\\FinalProjectAPI\\DTOs\\DoctorDTOs\\UpdateDoctorDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\DoctorDTOs\\UpdateDoctorDTO.cs",
+              "ToolTip": "D:\\Projects_ITI\\FinalProjectAPI\\DTOs\\DoctorDTOs\\UpdateDoctorDTO.cs",
+              "RelativeToolTip": "DTOs\\DoctorDTOs\\UpdateDoctorDTO.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABkAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T16:33:27.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "MedicalRecord.cs",
+              "DocumentMoniker": "D:\\Projects_ITI\\FinalProjectAPI\\Models\\MedicalRecord.cs",
+              "RelativeDocumentMoniker": "Models\\MedicalRecord.cs",
+              "ToolTip": "D:\\Projects_ITI\\FinalProjectAPI\\Models\\MedicalRecord.cs",
+              "RelativeToolTip": "Models\\MedicalRecord.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAA0wCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T18:04:31.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "D:\\Projects_ITI\\FinalProjectAPI\\Models\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "Models\\BaseEntity.cs",
+              "ToolTip": "D:\\Projects_ITI\\FinalProjectAPI\\Models\\BaseEntity.cs",
+              "RelativeToolTip": "Models\\BaseEntity.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA2wB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T17:31:39.018Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1283,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
